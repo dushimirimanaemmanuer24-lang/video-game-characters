@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video Game Characters Database</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🎮 Video Game Characters</h1>
+    <p>Discover Your Favorite Gaming Heroes</p>
+</header>
+
+<main>
+    <h2>Our Characters</h2>
+
+    <input
+        type="text"
+        id="search"
+        placeholder="🔍 Search character..."
+    >
+
+    <div id="characters"></div>
+
+    <section id="add-section">
+        <h2>Add New Character</h2>
+
+        <form id="character-form">
+            <input type="text" id="name" placeholder="Character name" required>
+            <input type="text" id="game" placeholder="Game name" required>
+            <input type="text" id="role" placeholder="Character role" required>
+            <input type="text" id="image" placeholder="Image path (e.g. images/batman.png)" required>
+
+            <button type="submit">➕ Add Character</button>
+        </form>
+    </section>
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
